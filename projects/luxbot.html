@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LuxBot | Rubber Duck Productions</title>
+<meta name="description" content="A supportive chatbot that picks up on your voice and facial expression and adjusts how it replies.">
+<meta name="claude:search" content="A supportive chatbot that picks up on your voice and facial expression and adjusts how it replies.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🦆%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="duck" viewBox="0 0 200 168">
+    <g stroke="#14301f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M164 48C180 42 197 49 194 58C191 69 174 71 161 67Z" fill="#ff7a1a"/>
+      <path d="M14 82C22 74 34 92 52 96C72 100 90 94 96 80C78 48 98 12 131 12C164 12 180 46 163 76C190 94 194 132 166 150C142 165 72 166 46 150C20 134 6 102 14 82Z" style="fill:var(--duck)"/>
+      <path d="M66 114C86 104 114 106 126 118C116 140 82 142 66 114Z" fill="none"/>
+    </g>
+    <circle cx="143" cy="44" r="6.5" fill="#14301f"/><circle cx="145.5" cy="41.5" r="2" fill="#fff"/>
+  </symbol>
+</svg>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="home" href="../index.html">Rubber Duck Productions</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#members">Members</a>
+      <a href="https://github.com/Rubber-Duck-Productions">GitHub</a>
+    </nav>
+    <div class="lead">
+      <p class="event">StormHacks 2025, October 2025</p>
+      <h1>LuxBot</h1>
+      <p class="tag">A chatbot that listens to how you say it.</p>
+      <p class="links"><a href="https://devpost.com/software/luxbot">Devpost</a><a href="https://github.com/Rubber-Duck-Productions/Stormhacks_2025">Code</a><a href="https://dev.to/yadav_singh_8b2d910255664/can-ai-help-in-crisis-moments-building-a-real-time-therapy-assistant-3m47">Read the article</a></p>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22Q75 0 150 22T300 22T450 22T600 22T750 22T900 22T1050 22T1200 22V44H0Z"/></svg>
+</header>
+<main>
+  <section class="pond">
+    <div class="wrap">
+      <h2>See it in action</h2>
+      <div class="shots one"><figure class="wide"><img src="../images/luxbot.jpg" alt="LuxBot session screen with a camera panel on the left and the Lux chat on the right, listening for speech" width="1174" height="609"><figcaption>A session with Lux: camera on the left, chat and voice controls on the right.</figcaption></figure></div>
+    </div>
+  </section>
+  <section class="about">
+    <div class="wrap">
+      <div class="story">
+        <h2>Why we made it</h2>
+        <p>Everyone needs to feel heard, but not everyone feels able to ask for help. We wanted to make that first step easier.</p>
+        <h2>What it does</h2>
+        <p>You talk or type to Lux, and it replies in a calm, supportive way. It uses your camera and voice to get a sense of how you’re feeling and responds to that as well as your words.</p>
+        <p>It can read its replies aloud, and it can summarise a conversation so you can pick it up again later.</p>
+        <h2>How it works</h2>
+        <p>The front end is React and TypeScript. An Express server handles requests to Gemini, which writes the replies and summaries, and to ElevenLabs, which does the voice. If ElevenLabs isn’t available, the browser’s built-in voice takes over. Summaries are saved in your own browser.</p>
+        <h2>The hard part</h2>
+        <p>We started with plain HTML pages and had to fit them into a React app. Getting voice, camera and chat running together without crashing took a lot of careful debugging.</p>
+        <h2>What’s next</h2>
+        <p>We’d like to add an anonymous mode that stores nothing, and an optional questionnaire so replies fit you better.</p>
+        <h2>Please note</h2>
+        <p>LuxBot is a hackathon prototype. It isn’t a therapist and doesn’t replace professional help.</p>
+      </div>
+      <aside>
+        <h2>Who built it</h2>
+        <ul class="team">
+          <li><svg class="duck" style="--duck:#ef4b3f" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/yadav412">Yadav Singh</a><p>Project manager, backend developer</p></div></li>
+          <li><svg class="duck" style="--duck:#ff9d3c" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/Refelk">Charan Lotey</a><p>Frontend developer</p></div></li>
+          <li><svg class="duck" style="--duck:#ffd21f" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/clarknvrs">Clark Noveros</a><p>Frontend developer</p></div></li>
+          <li><svg class="duck" style="--duck:#ff9fbd" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/QuangVTQ">Thiet Quang Vo</a><p>Frontend developer</p></div></li>
+        </ul>
+        <h2>Built with</h2>
+        <ul class="tech"><li>React</li><li>TypeScript</li><li>Node.js and Express</li><li>Google Gemini</li><li>ElevenLabs</li><li>Web Speech API</li></ul>
+      </aside>
+    </div>
+  </section>
+  <a class="next" href="f1-stocks.html"><span class="wrap">Next project: F1 Stocks</span></a>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Rubber Duck Productions</span>
+    <span><a href="https://github.com/Rubber-Duck-Productions">GitHub</a><a href="https://devpost.com/yadav412">Devpost</a></span>
+  </div>
+</footer>
+</body>
+</html>

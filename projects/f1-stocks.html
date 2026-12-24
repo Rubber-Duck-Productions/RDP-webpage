@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1 Stocks | Rubber Duck Productions</title>
+<meta name="description" content="Formula 1 meets the stock market. Pick a team and see the companies that sponsor it.">
+<meta name="claude:search" content="Formula 1 meets the stock market. Pick a team and see the companies that sponsor it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🦆%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="duck" viewBox="0 0 200 168">
+    <g stroke="#14301f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M164 48C180 42 197 49 194 58C191 69 174 71 161 67Z" fill="#ff7a1a"/>
+      <path d="M14 82C22 74 34 92 52 96C72 100 90 94 96 80C78 48 98 12 131 12C164 12 180 46 163 76C190 94 194 132 166 150C142 165 72 166 46 150C20 134 6 102 14 82Z" style="fill:var(--duck)"/>
+      <path d="M66 114C86 104 114 106 126 118C116 140 82 142 66 114Z" fill="none"/>
+    </g>
+    <circle cx="143" cy="44" r="6.5" fill="#14301f"/><circle cx="145.5" cy="41.5" r="2" fill="#fff"/>
+  </symbol>
+</svg>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="home" href="../index.html">Rubber Duck Productions</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#members">Members</a>
+      <a href="https://github.com/Rubber-Duck-Productions">GitHub</a>
+    </nav>
+    <div class="lead">
+      <p class="event">Fall Hacks 2025, September 2025</p>
+      <h1>F1 Stocks</h1>
+      <p class="tag">Speed on the track. Movement in the market.</p>
+      <p class="links"><a href="https://f1stocks.netlify.app">Live site</a><a href="https://devpost.com/software/f1-stocks">Devpost</a><a href="https://github.com/Rubber-Duck-Productions/CSSS_Fall_Hacks2025">Code</a></p>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22Q75 0 150 22T300 22T450 22T600 22T750 22T900 22T1050 22T1200 22V44H0Z"/></svg>
+</header>
+<main>
+  <section class="pond">
+    <div class="wrap">
+      <h2>Try it</h2>
+      <div class="try stocks">
+          <div class="teams" role="group" aria-label="Choose a Formula 1 team"></div>
+          <table><thead><tr><th scope="col">Sponsor</th><th scope="col">Ticker</th><th scope="col">Saved price</th></tr></thead><tbody id="rows"></tbody></table>
+        </div>
+        <p class="note">Up to six sponsors per team. Prices are the ones we saved for the hackathon in 2025, not live quotes.</p>
+        <div class="shots one"><figure class="wide"><img src="../images/f1-stocks.jpg" alt="F1 Stock Match with team cards and the Mercedes sponsor list open" width="1172" height="598"><figcaption>The original site, with the Mercedes sponsors open.</figcaption></figure></div>
+    </div>
+  </section>
+  <section class="about">
+    <div class="wrap">
+      <div class="story">
+        <h2>Why we made it</h2>
+        <p>The theme was “mashup”, and we like both Formula 1 and stocks. So we put them together.</p>
+        <h2>What it does</h2>
+        <p>Every F1 car is covered in sponsors, and many of them are public companies. Pick one of the ten teams and its card opens to show those companies, their tickers and their share prices.</p>
+        <h2>How it works</h2>
+        <p>It’s plain HTML, CSS and JavaScript. We researched the sponsors by hand and built our own JSON file with over 100 entries. Choosing a sponsor looks up its current price through a stock data service.</p>
+        <h2>The hard part</h2>
+        <p>Scaling the cards to different screens fought us the whole way, and there wasn’t much time. We had to choose which features to finish and which to drop.</p>
+        <h2>What’s next</h2>
+        <p>Live prices for every sponsor instead of our saved ones, and a layout that works better on phones.</p>
+      </div>
+      <aside>
+        <h2>Who built it</h2>
+        <ul class="team">
+          <li><svg class="duck" style="--duck:#ef4b3f" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/yadav412">Yadav Singh</a><p>Team lead, data and dropdowns</p></div></li>
+          <li><svg class="duck" style="--duck:#ff9d3c" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/Refelk">Charan Lotey</a><p>Styling and About page</p></div></li>
+          <li><svg class="duck" style="--duck:#ffd21f" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/clarknvrs">Clark Noveros</a><p>Sponsor data</p></div></li>
+          <li><svg class="duck" style="--duck:#ff9fbd" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/QuangVTQ">Thiet Quang Vo</a><p>UI styling</p></div></li>
+        </ul>
+        <h2>Built with</h2>
+        <ul class="tech"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>JSON</li></ul>
+      </aside>
+    </div>
+  </section>
+  <a class="next" href="auramonitor.html"><span class="wrap">Next project: AuraMonitor</span></a>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Rubber Duck Productions</span>
+    <span><a href="https://github.com/Rubber-Duck-Productions">GitHub</a><a href="https://devpost.com/yadav412">Devpost</a></span>
+  </div>
+</footer>
+<script>
+const data = {"Ferrari": [["HP Inc", "HPQ", 26.71], ["Shell Plc", "SHEL", 2730.0], ["Amazon.com, Inc.", "AMZN", 219.78], ["UniCredit S.p.A", "UCG.MI", 15.2], ["Ray-Ban (EssilorLuxottica)", "EL.PA", 45.3], ["MAHLE Metal Leve S.A.", "LEVE3.SA", 8.5]], "Mercedes": [["Petronas Gas Berhad", "6033.KL", 18.5], ["CrowdStrike Holdings, Inc.", "CRWD", 481.42], ["SAP SE", "SAP", 264.08], ["TeamViewer SE", "TMV", 12.3], ["UBS Group AG", "UBS", 28.75], ["QUALCOMM Incorporated", "QCOM", 145.6]], "McLaren": [["Alphabet Inc.", "GOOG", 247.18], ["Dell Technologies", "DELL", 130.76], ["Cisco Systems Inc.", "CSCO", 67.22], ["British American Tobacco", "BATS.L", 28.5], ["Smartsheet Inc.", "SMAR", 45.2], ["Arrow Electronics Inc.", "ARW", 125.8]], "Red Bull": [["Oracle Corporation", "ORCL", 283.46], ["Electronic Arts Inc.", "EA", 193.35], ["Visa Inc.", "V", 337.37], ["Energizer Holdings, Inc.", "ENR", 25.9], ["Heineken N.V", "HEINY", 45.6], ["LVMH", "LVMUY", 785.4]], "Alpine": [["Eni SpA", "ENI.BE", 15.27], ["MercadoLibre Inc.", "MELI", 2468.42], ["Microsoft Corporation", "MSFT", 511.46], ["Renault SA", "RNO", 35.4], ["Sprinklr Inc.", "CXM", 8.5], ["Boeing Co.", "BA", 185.6]], "Aston Martin": [["Cognizant Technology Solutions", "CTSH", 66.98], ["Xerox Holdings Corp", "XRX", 3.75], ["Saudi Arabian Oil", "2222.SR", 88.0], ["SentinelOne Inc", "S", 18.5], ["Citigroup Inc", "C", 55.4], ["NetApp Inc", "NTAP", 85.2]], "Haas": [["Topgolf Callaway Brands", "MODG", 9.47], ["MGM Resorts International", "MGM", 35.6], ["Toyota Motor Corp", "TM", 198.1], ["Commscope Holding Company", "COMM", 2.15], ["Mphasis Ltd", "MPHASIS", 45.6]], "Sauber": [["Meier Tobler Group AG", "MTG.SW", 35.95], ["Hewlett Packard Enterprise", "HPE", 24.0], ["Mitsubishi Electric", "6503.T", 3815], ["Sunoco LP", "SUN", 45.2], ["Edelweiss Financial Services", "EDELWEISS", 125.4]], "Racing Bulls": [["Randstad", "RAND.AS", 36.2], ["Visa Inc", "V", 337.37], ["Dynatrace, Inc.", "DT", 49.51], ["Honda Motor Co.", "HMC", 28.5], ["Pirelli & C. S.p.A.", "PIRC.MI", 4.85], ["Siemens AG", "SIE.DE", 145.8]], "Williams": [["Atlassian Corporation", "TEAM", 166.65], ["Energizer Holdings, Inc.", "ENR", 25.9], ["Super Group", "SGHC", 13.3], ["Komatsu Ltd.", "KMTUY", 28.5], ["THG Plc", "THG.L", 0.85]]};
+const teams = document.querySelector(".teams"), rows = document.getElementById("rows");
+function show(name) {
+  for (const b of teams.children) b.setAttribute("aria-pressed", b.textContent === name);
+  rows.replaceChildren(...data[name].map(r => {
+    const tr = document.createElement("tr");
+    r.forEach((v, i) => { const td = document.createElement("td"); td.textContent = i === 2 ? v.toFixed(2) : v; tr.append(td); });
+    return tr;
+  }));
+}
+for (const name in data) {
+  const b = document.createElement("button");
+  b.type = "button"; b.textContent = name; b.onclick = () => show(name);
+  teams.append(b);
+}
+show("Ferrari");
+</script>
+</body>
+</html>

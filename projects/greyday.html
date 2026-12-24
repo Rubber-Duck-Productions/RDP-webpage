@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreyDay | Rubber Duck Productions</title>
+<meta name="description" content="Rain cancelled your plans? It checks the weather, finds indoor spots nearby and gives you a new plan.">
+<meta name="claude:search" content="Rain cancelled your plans? It checks the weather, finds indoor spots nearby and gives you a new plan.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🦆%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="duck" viewBox="0 0 200 168">
+    <g stroke="#14301f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M164 48C180 42 197 49 194 58C191 69 174 71 161 67Z" fill="#ff7a1a"/>
+      <path d="M14 82C22 74 34 92 52 96C72 100 90 94 96 80C78 48 98 12 131 12C164 12 180 46 163 76C190 94 194 132 166 150C142 165 72 166 46 150C20 134 6 102 14 82Z" style="fill:var(--duck)"/>
+      <path d="M66 114C86 104 114 106 126 118C116 140 82 142 66 114Z" fill="none"/>
+    </g>
+    <circle cx="143" cy="44" r="6.5" fill="#14301f"/><circle cx="145.5" cy="41.5" r="2" fill="#fff"/>
+  </symbol>
+</svg>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="home" href="../index.html">Rubber Duck Productions</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#members">Members</a>
+      <a href="https://github.com/Rubber-Duck-Productions">GitHub</a>
+    </nav>
+    <div class="lead">
+      <p class="event">JourneyHacks 2026, January 2026</p>
+      <h1>GreyDay</h1>
+      <p class="tag">Because grey days still deserve great plans.</p>
+      <p class="links"><a href="https://greyday.netlify.app/">Live site</a><a href="https://devpost.com/software/greyday">Devpost</a><a href="https://github.com/Rubber-Duck-Productions/JourneyHacks_2026">Code</a></p>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22Q75 0 150 22T300 22T450 22T600 22T750 22T900 22T1050 22T1200 22V44H0Z"/></svg>
+</header>
+<main>
+  <section class="pond">
+    <div class="wrap">
+      <h2>See it in action</h2>
+      <div class="shots"><figure class="wide"><img src="../images/greyday-map.jpg" alt="GreyDay home screen: a map of Burnaby with pins, and a panel showing 5 degrees and light rain" width="1110" height="609"><figcaption>The map finds indoor activities near you and shows the current weather.</figcaption></figure><figure class=""><img src="../images/greyday-plan.jpg" alt="Today’s Plan screen with a cafe, a dinner spot and a place to relax" width="1112" height="609"><figcaption>Today’s Plan picks a café, a meal and somewhere to unwind.</figcaption></figure><figure class=""><img src="../images/greyday-weather.jpg" alt="Weather screen showing light rain, 5 degrees and a jacket meter" width="856" height="609"><figcaption>The weather page has a jacket meter.</figcaption></figure></div>
+    </div>
+  </section>
+  <section class="about">
+    <div class="wrap">
+      <div class="story">
+        <h2>Why we made it</h2>
+        <p>You wake up with plans, it starts raining, and everything falls apart. Weather apps tell you it’s raining and map apps show you places, but nothing tells you what to do now.</p>
+        <h2>What it does</h2>
+        <p>GreyDay finds where you are, checks the weather and looks for indoor places close by. Then it puts together a three-part plan: a café to warm up in, somewhere to eat, and a spot to have a drink or relax.</p>
+        <p>You can also search another city, drop pins on the map and save favourites.</p>
+        <h2>How it works</h2>
+        <p>The map runs on Leaflet, weather comes from OpenWeather, and places come from Google Maps. Gemini turns all of that into a plan. A small server sits in the middle to pass requests along and keep the API keys private.</p>
+        <h2>The hard part</h2>
+        <p>Browsers kept blocking our API requests, and one missing key could break the whole app. We added a fallback to sample data so a failed service doesn’t take everything down with it.</p>
+        <h2>What we learned</h2>
+        <p>People stuck in the rain don’t want more information. They want someone to make the decision.</p>
+      </div>
+      <aside>
+        <h2>Who built it</h2>
+        <ul class="team">
+          <li><svg class="duck" style="--duck:#ef4b3f" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/yadav412">Yadav Singh</a><p>Lead backend developer, project manager</p></div></li>
+          <li><svg class="duck" style="--duck:#ff9d3c" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/Refelk">Charan Lotey</a><p>Home, favourites and profile pages</p></div></li>
+          <li><svg class="duck" style="--duck:#ffd21f" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/clarknvrs">Clark Noveros</a><p>Weather and Today’s Plan pages</p></div></li>
+          <li><svg class="duck" style="--duck:#b9a5f2" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/mgaunghtetkhine">Aung Htet Khine</a><p>Chatbot and activities</p></div></li>
+        </ul>
+        <h2>Built with</h2>
+        <ul class="tech"><li>JavaScript</li><li>Tailwind CSS</li><li>Google Gemini</li><li>Google Maps</li><li>OpenWeather</li><li>Leaflet</li></ul>
+      </aside>
+    </div>
+  </section>
+  <a class="next" href="luxbot.html"><span class="wrap">Next project: LuxBot</span></a>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Rubber Duck Productions</span>
+    <span><a href="https://github.com/Rubber-Duck-Productions">GitHub</a><a href="https://devpost.com/yadav412">Devpost</a></span>
+  </div>
+</footer>
+</body>
+</html>
