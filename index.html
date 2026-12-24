@@ -1,198 +1,156 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rubber Duck Productions</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="duckie.webp" type="image/webp">
-    <style>
-        /* ---------- Global ---------- */
-        html, body {
-            min-height: 100vh;
-            margin: 0;
-            font-family: 'Courier New', Courier, monospace;
-        }
-        body {
-            display: flex;
-            flex-direction: column;
-            background-color: rgba(0,0,0,0.833);
-            background-image: url("duckie.webp");
-            background-position: center;
-            background-repeat: no-repeat;
-            -webkit-mask-image: radial-gradient(circle, black 60%, transparent 100%);
-            mask-image: radial-gradient(circle, black 60%, transparent 100%);
-        }
-
-        /* ---------- Header Dropdown ---------- */
-        .nav {
-            display: flex;
-            justify-content: center;
-            margin: 20px 0;
-        }
-        .drop {
-            position: relative;
-        }
-        .drip {
-            background-color: #090f0036;
-            border-radius: 50px;
-            color: black;
-            font-weight: 600;
-            padding: 16px 25px;
-            font-size: 16px;
-            cursor: pointer;
-            border: none;
-        }
-        .drip:hover { background-color: #7d8083; }
-        .content {
-            display: none;
-            position: absolute;
-            background-color: #767676a6;
-            padding: 16px;
-            border-radius: 30px;
-            min-width: 160px;
-            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
-            z-index: 1;
-            top: 50px;
-            left: 0;
-        }
-        .content a {
-            color: black;
-            padding: 12px 16px;
-            text-decoration: none;
-            display: block;
-        }
-        .content a:hover { background-color: #99e2f545; border-radius: 40px; }
-        .show { display: block; }
-
-        /* ---------- Title ---------- */
-        .title {
-            text-align: center;
-            color: rgb(7,7,7);
-            padding: 10px;
-            margin-bottom: 40px;
-            font-size: 32px;
-        }
-
-        /* ---------- Carousel ---------- */
-        .carousel {
-            position: relative;
-            width: 300px;
-            margin: 0 auto 50px auto;
-            overflow: hidden;
-            border-radius: 30px;
-            border: solid black;
-        }
-        .carousel-track {
-            display: flex;
-            transition: transform 0.5s ease-in-out;
-        }
-        .slide {
-            min-width: 100%;
-            height: 200px;
-            object-fit: cover;
-        }
-        .carousel button {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(0,0,0,0.6);
-            color: white;
-            border: none;
-            font-size: 24px;
-            cursor: pointer;
-            padding: 5px 10px;
-        }
-        .prev { left: 5px; }
-        .next { right: 5px; }
-
-        /* ---------- Footer ---------- */
-        footer {
-            background-color: #01000f6c;
-            padding: 20px;
-            border-radius: 40px;
-            max-width: 300px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            margin: auto;
-            margin-top: auto; /* push footer to bottom */
-            margin-bottom: 20px;
-        }
-        .link { text-decoration: none; font-weight: 700; color: black; margin-bottom: 5px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rubber Duck Productions</title>
+<meta name="description" content="Rubber Duck Productions is a hackathon team from Canada. See our four projects and meet the team.">
+<meta name="claude:search" content="Rubber Duck Productions is a hackathon team from Canada. See our four projects and meet the team.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🦆%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- Header with dropdown -->
-    <header>
-        <div class="nav">
-            <div class="drop">
-                <button class="drip">Menu</button>
-                <div id="links" class="content">
-                    <a href="">Projects</a>
-                    <a href="">Members</a>
-                    <a href="">Events</a>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Main content -->
-    <main>
-        <p class="title">Rubber Duck Productions</p>
-
-        <div class="carousel">
-            <button class="prev">❮</button>
-            <div class="carousel-track">
-                <img src="duckie.webp" class="slide active">
-                <img src="water.webp" class="slide">
-                <img src="duckie.webp" class="slide">
-            </div>
-            <button class="next">❯</button>
-        </div>
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <a class="link" href="index.html">Rubber Duck Productions</a>
-        <p class="copyright">Copyrigh©2025</p>
-    </footer>
-
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="duck" viewBox="0 0 200 168">
+    <g stroke="#14301f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M164 48C180 42 197 49 194 58C191 69 174 71 161 67Z" fill="#ff7a1a"/>
+      <path d="M14 82C22 74 34 92 52 96C72 100 90 94 96 80C78 48 98 12 131 12C164 12 180 46 163 76C190 94 194 132 166 150C142 165 72 166 46 150C20 134 6 102 14 82Z" style="fill:var(--duck)"/>
+      <path d="M66 114C86 104 114 106 126 118C116 140 82 142 66 114Z" fill="none"/>
+    </g>
+    <circle cx="143" cy="44" r="6.5" fill="#14301f"/><circle cx="145.5" cy="41.5" r="2" fill="#fff"/>
+  </symbol>
+</svg>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#members">Members</a>
+      <a href="https://github.com/Rubber-Duck-Productions">GitHub</a>
+    </nav>
+    <div class="hero">
+      <div class="intro">
+        <h1>Rubber Duck Productions</h1>
+        <p>We’re a hackathon team from Canada. We build things over a weekend and explain the bugs to a duck.</p>
+      </div>
+      <div class="scene">
+        <svg class="reeds" viewBox="0 0 190 260" aria-hidden="true"><g fill="none" stroke="#2f7d46" stroke-width="7" stroke-linecap="round"><path d="M48 260C46 180 40 130 44 62"/><path d="M96 260C98 170 104 110 98 22"/><path d="M142 260C140 200 150 150 146 96"/></g><g fill="#4fa15a"><path d="M66 260C60 190 30 150 4 134C24 176 40 210 48 260Z"/><path d="M112 260C116 180 146 140 186 116C160 170 142 210 134 260Z"/><path d="M76 260C72 200 74 150 68 104C90 150 98 210 94 260Z"/></g><g stroke="#7a4a26" stroke-width="19" stroke-linecap="round"><path d="M44 58V92"/><path d="M98 18V58"/><path d="M146 92V122"/></g></svg>
+        <button class="float" type="button" aria-label="Ask the duck for debugging advice">
+          <span class="bubble" aria-live="polite">Quack. What’s broken?</span>
+          <svg class="duck" aria-hidden="true"><use href="#duck"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22Q75 0 150 22T300 22T450 22T600 22T750 22T900 22T1050 22T1200 22V44H0Z"/></svg>
+</header>
+<main>
+  <section class="pond" id="projects">
+    <div class="wrap">
+      <h2>What we’ve hatched</h2>
+      <ul class="cards">
+        <li class="card">
+          <div class="roast"><b>bro really said that</b><svg class="duck" style="--duck:#ef4b3f" aria-hidden="true"><use href="#duck"/></svg></div>
+          <div>
+            <p class="event">SillyHacks 2026</p>
+            <h3><a href="projects/auramonitor.html">AuraMonitor</a></h3>
+            <p>A browser extension that catches you typing something cringe and stops you before you hit send.</p>
+          </div>
+        </li>
+        <li class="card">
+          <img src="images/greyday-map.jpg" alt="" loading="lazy">
+          <div>
+            <p class="event">JourneyHacks 2026</p>
+            <h3><a href="projects/greyday.html">GreyDay</a></h3>
+            <p>Rain cancelled your plans? It checks the weather, finds indoor spots nearby and gives you a new plan.</p>
+          </div>
+        </li>
+        <li class="card">
+          <img src="images/luxbot.jpg" alt="" loading="lazy">
+          <div>
+            <p class="event">StormHacks 2025</p>
+            <h3><a href="projects/luxbot.html">LuxBot</a></h3>
+            <p>A supportive chatbot that picks up on your voice and facial expression and adjusts how it replies.</p>
+          </div>
+        </li>
+        <li class="card">
+          <img src="images/f1-stocks.jpg" alt="" loading="lazy">
+          <div>
+            <p class="event">Fall Hacks 2025</p>
+            <h3><a href="projects/f1-stocks.html">F1 Stocks</a></h3>
+            <p>Formula 1 meets the stock market. Pick a team and see the companies that sponsor it.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="flock" id="members">
+    <div class="wrap">
+      <h2>The flock</h2>
+      <p>Pick a duck to see their Devpost.</p>
+      <ul class="members">
+        <li>
+          <a href="https://devpost.com/yadav412"><svg class="duck" style="--duck:#ef4b3f" aria-hidden="true"><use href="#duck"/></svg><strong>Yadav Singh</strong></a>
+          <p>Project manager and backend developer</p>
+          <p class="on">All four projects</p>
+        </li>
+        <li>
+          <a href="https://devpost.com/Refelk"><svg class="duck" style="--duck:#ff9d3c" aria-hidden="true"><use href="#duck"/></svg><strong>Charan Lotey</strong></a>
+          <p>Frontend developer</p>
+          <p class="on">GreyDay, LuxBot, F1 Stocks</p>
+        </li>
+        <li>
+          <a href="https://devpost.com/clarknvrs"><svg class="duck" style="--duck:#ffd21f" aria-hidden="true"><use href="#duck"/></svg><strong>Clark Noveros</strong></a>
+          <p>Frontend developer</p>
+          <p class="on">GreyDay, LuxBot, F1 Stocks</p>
+        </li>
+        <li>
+          <a href="https://devpost.com/QuangVTQ"><svg class="duck" style="--duck:#ff9fbd" aria-hidden="true"><use href="#duck"/></svg><strong>Thiet Quang Vo</strong></a>
+          <p>Frontend developer</p>
+          <p class="on">LuxBot, F1 Stocks</p>
+        </li>
+        <li>
+          <a href="https://devpost.com/mgaunghtetkhine"><svg class="duck" style="--duck:#b9a5f2" aria-hidden="true"><use href="#duck"/></svg><strong>Aung Htet Khine</strong></a>
+          <p>Chatbot developer</p>
+          <p class="on">GreyDay</p>
+        </li>
+        <li>
+          <a href="https://devpost.com/nna62"><svg class="duck" style="--duck:#ffffff" aria-hidden="true"><use href="#duck"/></svg><strong>Khai Ngo Thanh Nguyen</strong></a>
+          <p>NLP developer</p>
+          <p class="on">AuraMonitor</p>
+        </li>
+        <li>
+          <a href="https://devpost.com/Spencer101331"><svg class="duck" style="--duck:#4fc7be" aria-hidden="true"><use href="#duck"/></svg><strong>Spencer Han</strong></a>
+          <p>Frontend designer</p>
+          <p class="on">AuraMonitor</p>
+        </li>
+        <li>
+          <a href="https://devpost.com/niickzl"><svg class="duck" style="--duck:#7ec4ff" aria-hidden="true"><use href="#duck"/></svg><strong>Nick</strong></a>
+          <p>Extension developer</p>
+          <p class="on">AuraMonitor</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Rubber Duck Productions</span>
+    <span><a href="https://github.com/Rubber-Duck-Productions">GitHub</a><a href="https://devpost.com/yadav412">Devpost</a></span>
+  </div>
+</footer>
 <script>
-document.addEventListener("DOMContentLoaded", () => {
-    // Dropdown menu
-    const dripBtn = document.querySelector(".drip");
-    const links = document.getElementById("links");
-
-    dripBtn.addEventListener("click", () => {
-        links.classList.toggle("show");
-    });
-
-    window.addEventListener("click", (event) => {
-        if (!event.target.matches('.drip')) {
-            if (links.classList.contains('show')) {
-                links.classList.remove('show');
-            }
-        }
-    });
-
-    // Carousel
-    let index = 0;
-    const slides = document.querySelectorAll(".slide");
-    const track = document.querySelector(".carousel-track");
-
-    document.querySelector(".next").onclick = () => {
-        index = (index + 1) % slides.length;
-        track.style.transform = `translateX(-${index * 100}%)`;
-    };
-
-    document.querySelector(".prev").onclick = () => {
-        index = (index - 1 + slides.length) % slides.length;
-        track.style.transform = `translateX(-${index * 100}%)`;
-    };
+const lines = [
+  "Quack. What’s broken?",
+  "Explain it to me line by line.",
+  "Did you save the file?",
+  "Read the error again. Slowly.",
+  "Is that the right branch?",
+  "Check for a missing bracket."
+];
+let i = 0;
+document.querySelector(".float").addEventListener("click", () => {
+  i = (i + 1) % lines.length;
+  document.querySelector(".bubble").textContent = lines[i];
 });
 </script>
 </body>
