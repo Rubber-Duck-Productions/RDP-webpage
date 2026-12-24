@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AuraMonitor | Rubber Duck Productions</title>
+<meta name="description" content="A browser extension that catches you typing something cringe and stops you before you hit send.">
+<meta name="claude:search" content="A browser extension that catches you typing something cringe and stops you before you hit send.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🦆%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="duck" viewBox="0 0 200 168">
+    <g stroke="#14301f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M164 48C180 42 197 49 194 58C191 69 174 71 161 67Z" fill="#ff7a1a"/>
+      <path d="M14 82C22 74 34 92 52 96C72 100 90 94 96 80C78 48 98 12 131 12C164 12 180 46 163 76C190 94 194 132 166 150C142 165 72 166 46 150C20 134 6 102 14 82Z" style="fill:var(--duck)"/>
+      <path d="M66 114C86 104 114 106 126 118C116 140 82 142 66 114Z" fill="none"/>
+    </g>
+    <circle cx="143" cy="44" r="6.5" fill="#14301f"/><circle cx="145.5" cy="41.5" r="2" fill="#fff"/>
+  </symbol>
+</svg>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="home" href="../index.html">Rubber Duck Productions</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#members">Members</a>
+      <a href="https://github.com/Rubber-Duck-Productions">GitHub</a>
+    </nav>
+    <div class="lead">
+      <p class="event">SillyHacks 2026, April 2026</p>
+      <h1>AuraMonitor</h1>
+      <p class="tag">Preserving your aura, one message at a time.</p>
+      <p class="links"><a href="https://devpost.com/software/auramonitor">Devpost</a><a href="https://github.com/Rubber-Duck-Productions/SillyHacks_2026">Code</a></p>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22Q75 0 150 22T300 22T450 22T600 22T750 22T900 22T1050 22T1200 22V44H0Z"/></svg>
+</header>
+<main>
+  <section class="pond">
+    <div class="wrap">
+      <h2>Try it</h2>
+      <div class="try">
+          <form id="aura">
+            <label for="msg">Type a message and try to send it</label>
+            <textarea id="msg" rows="3">no cap that was lowkey skibidi</textarea>
+            <button type="submit">Send</button>
+          </form>
+          <div class="verdict" role="status"><svg class="duck" aria-hidden="true"><use href="#duck"/></svg><p id="said">The duck is waiting.</p></div>
+        </div>
+        <p class="note">This small version only checks for words from the extension’s own list. The real one also scores your message with BERTweet and gets a fresh roast from Gemini.</p>
+    </div>
+  </section>
+  <section class="about">
+    <div class="wrap">
+      <div class="story">
+        <h2>Why we made it</h2>
+        <p>There is so much new slang that it’s hard to tell what counts as cringe anymore. One of us kept getting called out for being too “brain rot”, so we built something to have the final say.</p>
+        <h2>What it does</h2>
+        <p>AuraMonitor sits in your browser and waits for you to press Enter in a text box. If your message scores as cringe, it never gets sent. You get a full-screen meme, a vine boom and a one-line roast instead.</p>
+        <p>There’s also a popup with an animated character you can chat with by typing or talking.</p>
+        <h2>How it works</h2>
+        <p>The extension passes your message to BERTweet, a language model trained on tweets, which scores its sentiment. That score is combined with a hand-made list of slang. If the result goes over 50%, the message is held and Gemini writes a roast of 12 words or fewer. ElevenLabs gives the popup character its voice.</p>
+        <h2>The hard part</h2>
+        <p>Only two of the four of us had much coding experience, so even Git took some explaining. We found a rhythm, and by the end everyone had something of theirs in it.</p>
+        <h2>What’s next</h2>
+        <p>Slang goes stale quickly, so the list needs to keep growing with it.</p>
+      </div>
+      <aside>
+        <h2>Who built it</h2>
+        <ul class="team">
+          <li><svg class="duck" style="--duck:#ef4b3f" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/yadav412">Yadav Singh</a><p>Backend developer, product contributor</p></div></li>
+          <li><svg class="duck" style="--duck:#7ec4ff" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/niickzl">Nick</a><p>Extension and cringe detection</p></div></li>
+          <li><svg class="duck" style="--duck:#ffffff" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/nna62">Khai Ngo Thanh Nguyen</a><p>NLP model and Devpost write-up</p></div></li>
+          <li><svg class="duck" style="--duck:#4fc7be" aria-hidden="true"><use href="#duck"/></svg><div><a href="https://devpost.com/Spencer101331">Spencer Han</a><p>Frontend design</p></div></li>
+        </ul>
+        <h2>Built with</h2>
+        <ul class="tech"><li>JavaScript</li><li>Chrome extension APIs</li><li>BERTweet on Hugging Face</li><li>Google Gemini</li><li>ElevenLabs</li></ul>
+      </aside>
+    </div>
+  </section>
+  <a class="next" href="greyday.html"><span class="wrap">Next project: GreyDay</span></a>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Rubber Duck Productions</span>
+    <span><a href="https://github.com/Rubber-Duck-Productions">GitHub</a><a href="https://devpost.com/yadav412">Devpost</a></span>
+  </div>
+</footer>
+<script>
+const words = ["skibidi","gyat","rizz","ohio","sigma","mewing","67","ratio","bussin","sus","yeet","poggers","uwu","rawr","griddy","mog","bffr","xd","owo","sybau","tuff","tweaking","chungus","tralalero","patapim","brainrot","unc"];
+const said = document.getElementById("said"), box = said.parentElement;
+document.getElementById("aura").addEventListener("submit", e => {
+  e.preventDefault();
+  const typed = document.getElementById("msg").value.toLowerCase().match(/[a-z0-9]+/g) || [];
+  const hit = typed.find(w => words.includes(w));
+  box.classList.toggle("bad", !!hit);
+  said.textContent = !typed.length ? "Say something first." : hit ? `“${hit}”? Bro really said that. Message blocked.` : "Clean. Your aura is safe. Message sent.";
+});
+</script>
+</body>
+</html>
